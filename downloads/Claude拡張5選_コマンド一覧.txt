@@ -1,0 +1,46 @@
+すみっち式 Claudeが化ける拡張5選 導入マニュアル
+
+確認日：2026年11月28日（各公式GitHubのREADME）
+
+A＝Claude Codeの入力欄に貼る／B＝ターミナルに貼る
+
+■ 1. Superpowers  https://github.com/obra/superpowers
+[A]
+/plugin install superpowers@claude-plugins-official
+
+最初に試す一言：
+カフェのホームページを作りたいです。作り始める前に、質問と計画から始めてください。
+
+■ 2. Claude Mem  https://github.com/thedotmack/claude-mem
+[A]
+/plugin marketplace add thedotmack/claude-mem
+/plugin install claude-mem
+
+最初に試す一言：
+あさひ珈琲のサイトのルールを覚えておいて。色は生成りと茶色、語尾はやわらかく、写真は朝の光で。
+
+■ 3. Anthropic Skills  https://github.com/anthropics/skills
+[A]
+/plugin marketplace add anthropics/skills
+/plugin install document-skills@anthropic-agent-skills
+
+最初に試す一言：
+あさひ珈琲向けに、ホームページ制作の営業提案書をPowerPointで作って。表紙・課題・提案・料金・スケジュールの5枚で。
+
+■ 4. Playwright MCP  https://github.com/microsoft/playwright-mcp
+[B]
+claude mcp add playwright npx @playwright/mcp@latest
+
+最初に試す一言：
+playwrightで、カフェ向けのホームページ制作サービスを3つ調べて、料金プランを表にまとめて。
+
+■ 5. Remotion  https://github.com/remotion-dev/remotion
+[B]
+npx create-video@latest --skills
+
+最初に試す一言：
+あさひ珈琲の商品紹介動画を作って。縦長で15秒、テロップは1文字ずつ出して、最後に店名を出して。
+
+■ STEP 0 Claude Code（まだの方）
+Mac：curl -fsSL https://claude.ai/install.sh | bash
+Windows：irm https://claude.ai/install.ps1 | iex
